@@ -1,0 +1,251 @@
+/************ RESET ************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 75px;
+}
+
+/************ BODY (RED + BLUE THEME) ************/
+body {
+  font-weight: 400;
+  overflow-x: hidden;
+  position: relative;
+
+  /* 🔴🔵 RED + BLUE GRADIENT BACKGROUND */
+  background: linear-gradient(135deg, #1a0000, #000a2b) !important;
+
+  color: #f3f4f6 !important;
+  font-family: 'Centra', sans-serif !important;
+}
+
+/************ TEXT RESET ************/
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  padding: 0;
+  line-height: normal;
+}
+
+p, a, li, button, ul {
+  margin: 0;
+  padding: 0;
+  line-height: normal;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+button {
+  border: 0;
+  background-color: transparent;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+}
+
+/************ LAYOUT ************/
+@media (min-width:1700px) {
+  main .container {
+    max-width: 100%;
+    padding: 0 150px;
+  }
+}
+
+p.success {
+  color: #22c55e;
+}
+
+p.danger {
+  color: #ef4444;
+}
+
+/************ NAVBAR ************/
+nav.navbar {
+  padding: 18px 0;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 9999;
+  transition: 0.32s ease-in-out;
+
+  background: rgba(10, 15, 30, 0.6);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+nav.navbar.scrolled {
+  padding: 0px 0;
+  background-color: rgba(10, 12, 20, 0.95);
+}
+
+nav.navbar a.navbar-brand {
+  width: 9%;
+}
+
+nav.navbar .navbar-nav .nav-link.navbar-link {
+  font-weight: 400;
+  color: #e5e7eb !important;
+  letter-spacing: 0.8px;
+  padding: 0 25px;
+  font-size: 18px;
+  opacity: 0.7;
+  transition: 0.3s ease-in-out;
+}
+
+nav.navbar .navbar-nav a.nav-link.navbar-link:hover,
+nav.navbar .navbar-nav a.nav-link.navbar-link.active {
+  opacity: 1;
+  color: #ff3b3b !important;
+}
+
+/************ SOCIAL ICONS ************/
+.social-icon a {
+  width: 42px;
+  height: 42px;
+  background: rgba(255, 255, 255, 0.06);
+  display: inline-flex;
+  border-radius: 50%;
+  margin-right: 6px;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: 0.3s ease-in-out;
+}
+
+.social-icon a:hover {
+  background: #ff3b3b;
+  transform: translateY(-2px);
+}
+
+/************ BUTTON ************/
+.navbar-text button {
+  font-weight: 700;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.25);
+  padding: 18px 34px;
+  font-size: 18px;
+  margin-left: 18px;
+  position: relative;
+  background-color: transparent;
+  transition: 0.3s ease-in-out;
+  overflow: hidden;
+}
+
+.navbar-text button::before {
+  content: "";
+  width: 0%;
+  height: 100%;
+  position: absolute;
+  background: linear-gradient(90deg, #ff3b3b, #3b6bff);
+  left: 0;
+  top: 0;
+  z-index: -1;
+  transition: 0.3s ease-in-out;
+}
+
+.navbar-text button:hover::before {
+  width: 100%;
+}
+
+/************ BURGER ************/
+nav.navbar .navbar-toggler:active,
+nav.navbar .navbar-toggler:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+/************ BANNER (RED + BLUE MIX) ************/
+.banner {
+  margin-top: 0;
+  padding: 260px 0 100px 0;
+
+  /* 🔴🔵 red + blue glowing background */
+  background: radial-gradient(circle at top left, rgba(255, 0, 60, 0.35), transparent 40%),
+              radial-gradient(circle at top right, rgba(0, 80, 255, 0.35), transparent 40%),
+              linear-gradient(135deg, #0b0f1a, #0b0f1a);
+
+  background-position: top center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.banner .tagline {
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  padding: 8px 10px;
+  background: rgba(255, 60, 60, 0.15);
+  border: 1px solid rgba(255, 60, 60, 0.25);
+  font-size: 20px;
+  margin-bottom: 16px;
+  display: inline-block;
+  border-radius: 8px;
+}
+
+.banner h1 {
+  font-size: 65px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  line-height: 1;
+  margin-bottom: 20px;
+  text-shadow: 0 0 20px rgba(255, 0, 60, 0.2);
+}
+
+.banner p {
+  color: #b6b6b6;
+  font-size: 18px;
+  letter-spacing: 0.8px;
+  line-height: 1.6em;
+  width: 96%;
+}
+
+/************ SKILLS ************/
+.skill {
+  padding: 0 0 50px 0;
+  position: relative;
+}
+
+.skill-bx {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 64px;
+  text-align: center;
+  padding: 60px 50px;
+  margin-top: -60px;
+  backdrop-filter: blur(10px);
+}
+
+.skill h2 {
+  font-size: 45px;
+  font-weight: 700;
+}
+
+.skill p {
+  color: #a1a1aa;
+  font-size: 18px;
+  letter-spacing: 0.8px;
+  line-height: 1.5em;
+  margin: 14px 0 75px 0;
+}
+
+.skill-slider {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.skill-slider .item img {
+  width: 50%;
+  margin: 0 auto 15px auto;
+} 
